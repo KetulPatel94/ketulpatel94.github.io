@@ -18,6 +18,7 @@
       --border-color: #cbd5e1; /* Slate 300 - distinct border for clear contrast */
       --summary-bg: #ffffff;
       --summary-border: #1a73e8;
+      --amd-green: #009a44;
     }
 
     [data-theme="dark"] {
@@ -30,6 +31,7 @@
       --border-color: #334155;
       --summary-bg: #1e293b;
       --summary-border: #3b82f6;
+      --amd-green: #10b981;
     }
 
     [data-theme="dark"] .company-logo {
@@ -224,6 +226,29 @@
     .company-logo {
       display: block;
       height: auto;
+    }
+
+    .amd-wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--text-main);
+    }
+
+    .amd-text {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 1.45rem;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .amd-mark {
+      width: 20px;
+      height: 20px;
+      display: block;
+      color: var(--amd-green);
+      flex-shrink: 0;
     }
 
     .ibm-logo {
@@ -645,7 +670,7 @@
     <div class="toolbar-title">
       <span style="font-weight: 700; letter-spacing: 0.02em; color: var(--accent);">KETUL PATEL</span>
       <span style="color: var(--text-muted); margin: 0 8px;">|</span>
-      <span style="color: var(--text-main); font-weight: 500;">Functional Verification Engineer & AI-DV Pioneer</span>
+      <span style="color: var(--text-main); font-weight: 500;">Staff Functional Verification Engineer &amp; AI-DV Pioneer</span>
     </div>
     <div class="toolbar-actions">
       <button class="btn" id="btn-theme" onclick="toggleTheme()">
@@ -677,13 +702,39 @@
     <!-- SUMMARY -->
     <div class="summary-section">
       <div class="summary-title">Summary</div>
-      Functional Verification Engineer with extensive expertise across CPU cores, distributed interrupt controllers, and AI/ML-driven verification frameworks. I lead the full silicon verification lifecycle—from early microarchitectural analysis and C++ reference modeling to SV-UVM testbench development, regression triaging, and pre-silicon coverage closure. I am leveraging agentic coding methodologies and LLMs to pioneer next-generation verification automation, autonomous triaging including holding two patents for ML-driven coverage-directed test template generation and regression optimization. My experience includes owning core-level verification for high-performance units (including IBM zSystems Instruction Fetch and Branch Prediction pipelines), validating ARM GICv3/v4 architectures, and deploying custom AI agents that identify testbench escapes with 85%–87% accuracy and boost overall verification efficiency by 30%.
+      Staff Functional Verification Engineer with extensive experience across CPU cores, distributed interrupt controllers, and AI/ML-driven verification frameworks. I lead the full silicon verification lifecycle - from early microarchitectural analysis and C++ reference modeling to UVM/OVL checker and assertion development, regression debugging, and pre-silicon coverage closure. Holding two U.S. patent applications for ML-driven coverage-directed test template generation and regression optimization, I use modern AI models and agentic coding workflows to accelerate RTL comprehension, failure triaging, and debug decisions. My experience spans functional verification ownership for AMD Instruction Cache and Branch Prediction (ICBP) units, IBM zSystems Instruction Fetch and Branch Prediction (IFB) pipelines, ARM GICv3/v4 architectures, and deploying custom AI agents that detect testbench escapes with 85%-87% accuracy and improve verification efficiency by 30%.
     </div>
 
     <!-- EXPERIENCE -->
     <section>
       <h2 class="section-title">Experience</h2>
       
+      <!-- AMD -->
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-company">
+            <span class="amd-wordmark" role="img" aria-label="AMD">
+              <span class="amd-text">AMD</span>
+              <svg class="amd-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M0 0h24v24l-6.7-6.7V6.7H6.7L0 0z"/>
+                <path fill="currentColor" d="M6.7 8.1L0 14.8V24h9.2l6.7-6.7H6.7V8.1z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="exp-location">Bengaluru, India</div>
+        </div>
+        <div class="exp-subheader">
+          <div class="exp-role">Functional Verification Engineer</div>
+          <div class="exp-date">AUGUST 2026 - PRESENT</div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Owned functional verification for the <span class="hi-bold-italic">Instruction Cache and Branch Prediction (ICBP)</span> unit, developing and integrating hardware checkers and hardware assertions using UVM and OVL methodologies for new microarchitectural features.</li>
+          <li>Drove functional coverage closure for ICBP pipelines by constructing covergroups, defining targeted coverpoints, and strategically filtering unachievable microarchitectural states.</li>
+          <li>Triaged and resolved complex block-level and core-level regression failures using Synopsys Verdi for deep waveform analysis (FSDB/VCD), pin-pointing microarchitectural RTL defects, timing bottlenecks, and verification environment mismatches within instruction fetch and branch prediction pipelines.</li>
+          <li>Leveraged state-of-the-art AI models and agentic coding workflows to accelerate ICBP RTL comprehension, automate regression failure triaging, and expedite root-cause debugging decisions.</li>
+        </ul>
+      </div>
+
       <!-- IBM -->
       <div class="exp-item">
         <div class="exp-header">
@@ -692,10 +743,10 @@
         </div>
         <div class="exp-subheader">
           <div class="exp-role">Functional Verification Engineer</div>
-          <div class="exp-date">JULY 2022 - PRESENT</div>
+          <div class="exp-date">JULY 2022 - JULY 2026</div>
         </div>
         <ul class="exp-bullets">
-          <li>Contributed to test planning and owned functional verification for <span class="hi-bold-italic">z18 and z17 (Telum II) Instruction Fetch and Branch Prediction (IFB)</span> unit using C++ and IBM's Fusion-based methodology.</li>
+          <li>Contributed to test planning and owned functional verification for <span class="hi-bold-italic">z18 and z17 (Telum II) Instruction Fetch and Branch Prediction (IFB)</span> units using C++ and IBM's Fusion-based methodology.</li>
           <li>Owned verification for key microarchitectural enhancements, including BTB2 prefetching, OSC load/store dependency prediction, and restructured BTB fields.</li>
           <li>Design and Patented two AI-driven DV Coverage frameworks: an autonomous LLM-based test generation engine and an ML-based regression optimizer that cut compute costs by 25%.</li>
           <li>Deployed custom Python ML/RAG agents and the proprietary <span class="hi-bold-italic">IBM BOB Agentic AI</span> tool for waveform analysis (FSDB/VCD), catching escapes with 85%–87% accuracy and improving triage by 30%.</li>
@@ -767,9 +818,9 @@
     <!-- PAGE BREAK FOR PRINTING -->
     <div class="page-break"></div>
 
-    <!-- MASTER THESIS -->
+    <!-- MASTER'S THESIS -->
     <section>
-      <h2 class="section-title">Master Thesis</h2>
+      <h2 class="section-title">Master's Thesis</h2>
       <div class="thesis-item">
         <div class="thesis-header">
           <div class="thesis-title">Design and Implementation of Low Power RISC-V Instruction Set Processor for Embedded Systems</div>
